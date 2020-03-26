@@ -1,4 +1,4 @@
-Salud oS **## GreenCleen **wiki!
+Salud oS  **GreenCleen ** wiki!
 
 Reinventando la cadena del KARMA. 
 Generar valor añadido recompensara a los mas valientes.
